@@ -1,0 +1,30 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Economy Rules Pack 2",
+        "description": "Enforces job-specific mining and herding rules.",
+        "uuid": "8f3a5b29-1e7c-4d82-b9f4-6a0c2d3e5f1b",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "c7d8e9f0-1a2b-3c4d-5e6f-7a8b9c0d1e2f",
+            "version": [1, 0, 0]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "uuid": "b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e",
+            "entry": "scripts/main.js",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "1.11.0"
+        }
+    ]
+}
